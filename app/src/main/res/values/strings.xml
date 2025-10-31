@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Compose</string>
+    <string name="blood_pressure_last_menses">Дата начала последней менструации</string>
+    <string name="blood_pressure_sort_button">Сначала высокое давление</string>
+    <string name="blood_pressure_error_text">Произошла ошибка</string>
+    <string name="blood_pressure_error_retry_button">Попробуйте еще раз</string>
+</resources>
