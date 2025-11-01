@@ -26,6 +26,7 @@ fun  BloodPressureFragment (viewModel: BloodPressureViewModel) {
         }
     }
 
+
     LaunchedEffect(Unit) {
         viewModel.processIntent(BloodPressureIntent.LoadData)
     }
