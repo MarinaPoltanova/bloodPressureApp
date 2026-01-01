@@ -1,4 +1,4 @@
-package com.example.compose.presenter
+package com.example.compose.presenter.profile
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -13,8 +13,9 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.example.compose.R
 
+//will fix
 @Composable
-fun BloodPressureError() {
+fun ProfileError() {
     Box(
         modifier = Modifier
             .fillMaxSize(),

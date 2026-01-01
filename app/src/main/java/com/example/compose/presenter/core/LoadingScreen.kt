@@ -1,4 +1,4 @@
-package com.example.compose.presenter
+package com.example.compose.presenter.core
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
@@ -11,7 +11,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 
 @Composable
-fun BloodPressureLoadingScreen() {
+fun LoadingScreen() {
     Box(
         modifier = Modifier
             .fillMaxSize(),

@@ -1,6 +1,6 @@
-package com.example.compose.model
+package com.example.compose.model.profile
 
-data class BloodPressureState(
+data class ProfileState (
     val isLoading: Boolean? = false,
     val profile: List<String> = emptyList(),
     val isError: Boolean? = false
