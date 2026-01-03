@@ -20,7 +20,8 @@ class MainActivity : ComponentActivity() {
                     startDestination = "calendar"
                 ) {
                     composable("calendar") { CalendarFragment(navController) }
-                    composable("profile") { ProfileFragment(navController ) }
+//                    composable("profile") { ProfileFragment(navController ) }
+                    composable("profile") { ProfileFragment() }
                 }
         }
     }
